@@ -1,0 +1,3 @@
+We decided to apply different CSS styles to our user interface which will enhance the usability of our application and increase customer satisfaction. Some of the CSS styles that were applied:
+Grid and Flex: These different CSS styles were applied in various places in our user interface. For example, the restaurants/cafes page and the menu items page because it allow us to create a responsive appearance of our web pages when using different screen sizes.
+Responsiveness Design: ServeHarmony user interface is responsive which means that our user interface supports different screen sizes. this feature is achieved by using media queries.
